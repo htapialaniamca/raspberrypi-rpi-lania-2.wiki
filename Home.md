@@ -41,3 +41,34 @@ En el siguiente documento se detallan los pasos a seguir para la configuración 
 
 8.	Conectar memoria SD, cable ethernet, monitor(HDMI), mouse y teclado.
 9.	Y a continuación realizar los siguientes pasos:
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/1.jpg)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/2A.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/3a.png)
+
+https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/4.png
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/1b.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/2b.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/3b.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/4b.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/5b.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/6b.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/7b.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/1c.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/2c.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/3c.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/4c.png)
+
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/5c.png)

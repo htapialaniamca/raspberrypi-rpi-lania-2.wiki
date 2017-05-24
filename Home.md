@@ -28,8 +28,13 @@ En el siguiente documento se detallan los pasos a seguir para la configuración 
 7.	Utilizando Win32 Disk Imager intalar la imagen en la memoria SD, como se observa a continuación:
 
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_2.png)
+
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_3.png)
+
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_4.png)
+
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_5.png)
+
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_6.png)
+
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_7.png)

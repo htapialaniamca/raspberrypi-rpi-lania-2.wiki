@@ -17,5 +17,5 @@ En el siguiente documento se detallan los pasos a seguir para la configuración 
 3.	Entrar a la página (https://www.raspberrypi.org/downloads/raspbian/)
 4.	Descargar RASPIAN JESSIE WITH PIXEL abril 2017, kernel 4.4, la cual corresponde a la versión estable más reciente al momento de redactar este documento.
 
-
+![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/RASPIAN%20JESSIE%20WITH%20PIXEL.png)
 

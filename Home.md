@@ -38,3 +38,6 @@ En el siguiente documento se detallan los pasos a seguir para la configuración 
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_6.png)
 
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/ejecución%20Win32_7.png)
+
+8.	Conectar memoria SD, cable ethernet, monitor(HDMI), mouse y teclado.
+9.	Y a continuación realizar los siguientes pasos:

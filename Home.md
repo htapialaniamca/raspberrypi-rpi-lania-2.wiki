@@ -1,0 +1,21 @@
+# Proyecto final – Cómputo de alto desempeño
+### Integrantes:
+### Anakaren Alcalá
+### Carlos Iván Rangel
+### Gloria Angelina Bardales
+### Luis Antonio Rivera
+### Ricardo Montes Estrada
+
+En el siguiente documento se detallan los pasos a seguir para la configuración de la Raspberry PI, con el objetivo de crear una supercomputadora uniendo cinco Raspberry PI:
+•	Instalación del sistema operativo
+•	Configuración de red
+•	Asignación del nombre al dispositivo
+
+## INSTALACIÓN DEL SISTEMA OPERATIVO
+1.	Adquirir una memoria SD clase 4 de 8GB como mínimo.
+2.	Formatear la memoria SD con formato lento “Fat32”.
+3.	Entrar a la página (https://www.raspberrypi.org/downloads/raspbian/)
+4.	Descargar RASPIAN JESSIE WITH PIXEL abril 2017, kernel 4.4, la cual corresponde a la versión estable más reciente al momento de redactar este documento.
+
+
+

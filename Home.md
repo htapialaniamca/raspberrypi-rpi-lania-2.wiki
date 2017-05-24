@@ -19,5 +19,5 @@ En el siguiente documento se detallan los pasos a seguir para la configuración 
 
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/RASPIAN%20JESSIE%20WITH%20PIXEL.png)
 
-5.	Descargar Win32 Disk, de la página 
+5.	Descargar Win32 Disk, de la página (https://sourceforge.net/projects/win32diskimager/)
 

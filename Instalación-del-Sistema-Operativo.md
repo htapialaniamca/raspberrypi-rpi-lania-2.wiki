@@ -17,7 +17,7 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_1.png" width="300" alt="Instalación-Paso-5">
 </p>
 
-6.	Utilizando *Win32 Disk Imager*, instalar en la memoria SD la imagen (_.img_) descargada en el paso 3, como se observa a continuación:
+6.	Utilizando *Win32 Disk Imager*, instalar en la memoria SD la imagen (archivo _.img_) descargada en el paso 3, como se observa a continuación:
 <p align="center">
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_2.png" width="300" alt="Instalación-Paso-6">
 </p>

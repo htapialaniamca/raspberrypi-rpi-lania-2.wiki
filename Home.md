@@ -14,6 +14,6 @@ Objetivo
 ---
 En el siguiente documento se detallan los pasos a seguir para la configuración de la Raspberry Pi, con el objetivo de crear una supercomputadora uniendo cinco placas.
 
-Procedimiento para configurar la Raspberry Pi
+Pasos a seguir
 ---
 1. Instalación del Sistema Operativo

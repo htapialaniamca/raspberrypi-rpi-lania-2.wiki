@@ -3,7 +3,7 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 1.	Adquirir una memoria SD clase 4 de 8 GB, como mínimo.
 2.	Formatear la memoria SD con el sistema de archivos FAT32, desactivando la opción Formato rápido en Opciones de formato.
 <p align="center">
-<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/formato.png" width="250" alt="Instalación-Paso-2">
+<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/formato.png" width="300" alt="Instalación-Paso-2">
 </p>
 
 3.	Entrar a la página https://www.raspberrypi.org/downloads/raspbian/ y descargar *RASPIAN JESSIE WITH PIXEL* abril 2017, kernel 4.4, la cual corresponde a la versión estable más reciente al momento de redactar este documento.
@@ -14,13 +14,14 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 4.	Descargar e instalar *Win32 Disk Imager*, de la página https://sourceforge.net/projects/win32diskimager/.
 5.	Ejecutar el programa *Win32 Disk Imager* en modo administrador.
 <p align="center">
-<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_1.png" width="250" alt="Instalación-Paso-5">
+<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_1.png" width="300" alt="Instalación-Paso-5">
 </p>
 
 6.	Utilizando *Win32 Disk Imager*, instalar en la memoria SD la imagen (_.img_) descargada en el paso 3, como se observa a continuación:
 <p align="center">
-<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_2.png" width="250" alt="Instalación-Paso-6">
+<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_2.png" width="300" alt="Instalación-Paso-6">
 </p>
+
 ![](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_3.png)
 
 ![](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ejecución%20Win32_4.png)

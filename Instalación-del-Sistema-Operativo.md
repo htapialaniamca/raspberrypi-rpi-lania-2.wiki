@@ -2,10 +2,9 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 
 1.	Adquirir una memoria SD clase 4 de 8 GB, como mínimo.
 2.	Formatear la memoria SD con el sistema de archivos FAT32, desactivando la opción Formato rápido en Opciones de formato.
-
-<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/formato.png" width="250" alt="Instalación-Paso-2" style="margin: 0 auto;">
-
-
+<p align="center">
+<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/formato.png" width="250" alt="Instalación-Paso-2">
+</p>
 3.	Entrar a la página https://www.raspberrypi.org/downloads/raspbian/ y descargar *RASPIAN JESSIE WITH PIXEL* abril 2017, kernel 4.4, la cual corresponde a la versión estable más reciente al momento de redactar este documento.
 
 <center><img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/RASPIAN%20JESSIE%20WITH%20PIXEL.png" width="462" alt="Instalación-Paso-3"></center>

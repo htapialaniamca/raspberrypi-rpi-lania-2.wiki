@@ -1,5 +1,5 @@
-INSTALACIÓN DEL SISTEMA OPERATIVO
-===
+A continuación se describe de manera general el procedimiento a seguir para instalar el Sistema Operativo [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) en la Raspberry Pi:
+
 1.	Adquirir una memoria SD clase 4 de 8GB como mínimo.
 2.	Formatear la memoria SD con formato lento “Fat32”.
 ![](https://github.com/htapialaniamca/raspberrypi-rpi-lania-2/blob/master/RPI_lania_2/formato.png)

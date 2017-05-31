@@ -1,4 +1,4 @@
-A continuación se describe de manera general el procedimiento a seguir para instalar el Sistema Operativo [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) en la Raspberry Pi:
+A continuación se describe de manera general el procedimiento a seguir para instalar el Sistema Operativo <a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian</a> en la Raspberry Pi:
 
 1.	Adquirir una memoria SD clase 4 de 8GB como mínimo.
 2.	Formatear la memoria SD con formato lento “Fat32”.

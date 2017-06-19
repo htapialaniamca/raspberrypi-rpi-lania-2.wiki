@@ -1,6 +1,6 @@
 A continuación se describe de manera general el procedimiento a seguir para instalar el Sistema Operativo [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) en la Raspberry Pi:
 
-1.	Adquirir una memoria SD clase 4 de 8 GB, como mínimo. Nuestro equipo utilizó una [tarjeta microSDHC de 32 GB marca Kingston](http://www.kingston.com/latam/flash/microsd_cards/sdc4).
+1.	Adquirir una memoria SD clase 4 de 8 GB, como mínimo. Nuestro equipo utilizó una tarjeta microSDHC de 32 GB marca [Kingston](http://www.kingston.com/latam/flash/microsd_cards/sdc4).
 2.	Formatear la memoria SD con el sistema de archivos FAT32, desactivando la opción Formato rápido en Opciones de formato.
 <p align="center">
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/formato.png" width="300" alt="Instalación-Paso-2">

@@ -8,7 +8,8 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 - Seleccionar la unidad que corresponda a la memoria SD recién conectada [*Drive: D:*].
 - Seleccionar la opción de borrado completo para el tipo de formato [*FORMAT TYPE: FULL (Erase)*].
 - Habilitar la opción de ajuste de tamaño de formato [*FORMAT SIZE ADJUSTMENT: ON*].
-- Iniciar el proceso borrado y formato y esperar a que concluya.
+- Iniciar el proceso borrado y formato.
+- Listo.
 <p align="center">
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/sdformatter.gif" alt="Instalación-Paso-2">
 </p>
@@ -26,6 +27,7 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 - Seleccionar la tarjeta SD a la que se va a copiar la imagen.
 - Click en *Flash* para iniciar la copia de la imagen a la tarjeta SD.
 - Al terminar la copia, inicia un proceso de validación para verificar que no haya errores.
+- Listo.
 <p align="center">
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/etcher.gif" alt="Instalación-Paso-4">
 </p>

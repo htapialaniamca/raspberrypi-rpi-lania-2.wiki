@@ -3,11 +3,11 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 1.	Adquirir una memoria SD clase 4 de 8 GB, como mínimo. Nuestro equipo utilizó una tarjeta microSDHC de 32 GB marca [Kingston](http://www.kingston.com/latam/flash/microsd_cards/sdc4).
 2.	Preparar la memoria SD para copiar la imagen del Sistema Operativo.
 - Descargar e instalar [SD Card Formatter](https://www.sdcard.org/downloads/formatter_4/index.html).
-- Conectar la memoria SD a la computadora [*Unidad D:*].
+- Conectar la memoria SD a la computadora `Unidad D:`.
 - Ejecutar el programa `SDFormatter`.
-- Seleccionar la unidad que corresponda a la memoria SD recién conectada [*Drive: D:*].
-- Seleccionar la opción de borrado completo para el tipo de formato [*FORMAT TYPE: FULL (Erase)*].
-- Habilitar la opción de ajuste de tamaño de formato [*FORMAT SIZE ADJUSTMENT: ON*].
+- Seleccionar la unidad que corresponda a la memoria SD recién conectada `Drive: D:`.
+- Seleccionar la opción de borrado completo para el tipo de formato `FORMAT TYPE: FULL (Erase)`.
+- Habilitar la opción de ajuste de tamaño de formato `FORMAT SIZE ADJUSTMENT: ON`.
 - Iniciar el proceso borrado y formato.
 - Listo.
 <p align="center">

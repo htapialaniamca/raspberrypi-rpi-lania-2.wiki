@@ -24,7 +24,7 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 - Ejecutar el programa `Etcher`.
 - Seleccionar el archivo `2017-04-10-raspbian-jessie.zip` descargado.
 - Seleccionar la tarjeta SD a la que se va a copiar la imagen.
-- Click *Flash* para iniciar la copia de la imagen a la tarjeta SD.
+- Click en *Flash* para iniciar la copia de la imagen a la tarjeta SD.
 - Al terminar la copia, inicia un proceso de validación para verificar que no haya errores.
 <p align="center">
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/etcher.gif" alt="Instalación-Paso-4">

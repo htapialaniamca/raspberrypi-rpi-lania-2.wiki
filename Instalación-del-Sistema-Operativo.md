@@ -25,7 +25,7 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 - Ejecutar el programa `Etcher`.
 - Seleccionar el archivo `2017-04-10-raspbian-jessie.zip` descargado.
 - Seleccionar la tarjeta SD a la que se va a copiar la imagen.
-- Click en *Flash* para iniciar la copia de la imagen a la tarjeta SD.
+- Click en *Flash!* para iniciar la copia de la imagen a la tarjeta SD.
 - Al terminar la copia, inicia un proceso de validación para verificar que no haya errores.
 - Listo.
 <p align="center">

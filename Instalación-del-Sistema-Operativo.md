@@ -1,14 +1,21 @@
 A continuación se describe de manera general el procedimiento a seguir para instalar el Sistema Operativo [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) en la Raspberry Pi:
 
 1.	Adquirir una memoria SD clase 4 de 8 GB, como mínimo. Nuestro equipo utilizó una tarjeta microSDHC de 32 GB marca [Kingston](http://www.kingston.com/latam/flash/microsd_cards/sdc4).
-2.	Formatear la memoria SD con el sistema de archivos FAT32, desactivando la opción Formato rápido en Opciones de formato.
+2.	Preparar la memoria SD para copiar la imagen del Sistema Operativo.
+- Descargar e instalar [SD Card Formatter](https://www.sdcard.org/downloads/formatter_4/index.html)
+- Conectar la memoria SD a la computadora.
+- Ejecutar el programa *SDFormatter*.
+- Seleccionar la unidad que corresponda a la memoria SD recién conectada (*Drive: D:*).
+- Seleccionar la opción de borrado completo para el tipo de formato (*FORMAT TYPE: FULL (Erase)*).
+- Habilitar la opción de ajuste de tamaño de formato (*FORMAT SIZE ADJUSTMENT: ON*).
+- Iniciar formato y esperar a que concluya el proceso.
 <p align="center">
-<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/formato.png" width="300" alt="Instalación-Paso-2">
+<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/sdformatter.gif" alt="Instalación-Paso-2">
 </p>
 
 3.	Entrar a la página https://www.raspberrypi.org/downloads/raspbian/ y descargar *RASPBIAN JESSIE WITH PIXEL* abril 2017, kernel 4.4, la cual corresponde a la versión estable más reciente al momento de redactar este documento.
 <p align="center">
-<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/RASPIAN%20JESSIE%20WITH%20PIXEL.png" width="462" alt="Instalación-Paso-3">
+<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/raspbian.png" width="462" alt="Instalación-Paso-3">
 </p>
 
 4.	Descargar e instalar *Win32 Disk Imager*, de la página https://sourceforge.net/projects/win32diskimager/.

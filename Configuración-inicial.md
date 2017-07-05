@@ -31,7 +31,7 @@ A continuación se describe de manera general el procedimiento a seguir para con
 - Abrir una `Terminal`.
 - Ejecutar el comando `ifconfig eth0`.
 - Ubicar la dirección IP del dispositivo.
-> En nuestro caso, la dirección asignada al dispositivo fue **192.168.100.71**.
+> En nuestro caso, la dirección asignada al dispositivo fue `192.168.100.71`.
 
 - Cerrar la terminal, ejecutando el comando `exit`.
 

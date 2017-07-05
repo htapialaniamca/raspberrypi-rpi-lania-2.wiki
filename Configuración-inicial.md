@@ -1,0 +1,1 @@
+A continuación se describe de manera general el procedimiento a seguir para configurar la Raspberry Pi:

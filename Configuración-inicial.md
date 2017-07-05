@@ -4,7 +4,7 @@ A continuación se describe de manera general el procedimiento a seguir para con
 2. Conectar un teclado USB a la Raspberry Pi.
 3. Conectar un mouse USB a la Raspberry Pi.
 4. Conectar la Raspberry Pi a un monitor con entrada HDMI.
-5. Conectar la Raspberry Pi a una red local, por medio de un cable Ethernet.
+5. Conectar la Raspberry Pi a una red local, usando un cable Ethernet.
 6. Conectar la Raspberry Pi a la corriente eléctrica, usando un cargador micro-USB.
 > Nota: Se recomienda alimentar la Raspberry Pi con voltaje de 5V y corriente de 2A.
 
@@ -31,6 +31,8 @@ A continuación se describe de manera general el procedimiento a seguir para con
 - Abrir una `Terminal`.
 - Ejecutar el comando `ifconfig eth0`.
 - Ubicar la dirección IP del dispositivo.
+> En nuestro caso, la dirección asignada al dispositivo fue **192.168.100.71**.
+
 - Cerrar la terminal, ejecutando el comando `exit`.
 
 10. Apagar el sistema.

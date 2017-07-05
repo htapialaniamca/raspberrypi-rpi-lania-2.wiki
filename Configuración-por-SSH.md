@@ -34,7 +34,7 @@ A continuación se describe de manera general el procedimiento a seguir para rea
 - Seleccionar `Ok` y cuando lo solicite, introducir el nuevo hostname.
 > Nota: Por defecto, la Raspberry Pi tiene el hostname `raspberrypi`.
 
-- El hostname se utiliza para conectarse al dispositivo sin necesidad de la IP.
+- El hostname se utilizará para conectarse al dispositivo sin necesidad de la dirección IP.
 > El hostname de la Raspberry Pi de nuestro equipo es `rpi-lania2`.
 
 - `Ok` para confirmar.

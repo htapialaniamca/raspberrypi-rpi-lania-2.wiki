@@ -28,4 +28,5 @@ A continuación se describe de manera general el procedimiento a seguir para ins
 - Click en *Flash!* para iniciar la copia de la imagen a la tarjeta Micro SD.
 - Al terminar la copia, inicia un proceso de validación para verificar que no haya errores.
 - Listo.
+
 ![Instalación-Paso-4](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/etcher.gif)

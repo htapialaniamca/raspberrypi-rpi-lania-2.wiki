@@ -1,6 +1,6 @@
 A continuación se describe de manera general el procedimiento a seguir para configurar la Raspberry Pi por primera vez:
 
-1. Conectar la memoria Micro SD a la Raspberry Pi con la imagen del Sistema Operativo instalada.
+1. Conectar la memoria Micro SD con la imagen del Sistema Operativo a la Raspberry Pi.
 2. Conectar un teclado USB a la Raspberry Pi.
 3. Conectar un mouse USB a la Raspberry Pi.
 4. Conectar la Raspberry Pi a un monitor con entrada HDMI.
@@ -10,3 +10,15 @@ A continuación se describe de manera general el procedimiento a seguir para con
 <p align="center">
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/alimentacion.jpg" width="450" alt="Configuración-Paso-5">
 </p>
+
+6. Esperar a que la Raspberry Pi realice la configuración necesaria.
+7. Una vez concluida la configuración, se debe mostrar una pantalla como la siguiente:
+![Configuración-Paso-7](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/inicio.jpg)
+8. Habilitar interfaces SSH y VNC.
+- Seleccionar la opción `Raspberry Pi Configuration`, ubicada en el menú `Preferences` del menú inicial.
+- Seleccionar la pestaña `Interfaces`.
+- Habilitar la interfaz SSH (seleccionar la opción `Enabled`).
+- Habilitar la interfaz VNC (seleccionar la opción `Enabled`).
+![Configuración-Paso-7](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/interfaces.png)
+9. Apagar el sistema.
+- Seleccionar la opción `Shutdown...` del menú inicial.

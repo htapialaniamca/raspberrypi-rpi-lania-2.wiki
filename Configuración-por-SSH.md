@@ -19,3 +19,12 @@ A continuación se describe de manera general el procedimiento a seguir para rea
 <p align="center">
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ssh.gif" alt="Configuración-SSH-Paso-3">
 </p>
+
+4. Cambiar contraseña.
+- Ejecutar el comando: `sudo raspi-config`.
+- El comando solicita introducir nuevamente la contraseña de administrador: `raspberry`.
+- Seleccionar la opción `1. Change User Password`.
+- Seleccionar `Ok` y cuando lo solicite, introducir el nuevo password.
+> Nota: El password de la Raspberry Pi de nuestro equipo es `lania2`.
+
+- `Ok` para confirmar.

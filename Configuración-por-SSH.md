@@ -16,9 +16,7 @@ A continuación se describe de manera general el procedimiento a seguir para rea
 - Escribir el password solicitado.
 > Nota: Por defecto, la Raspberry Pi tiene el password `raspberry`.
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ssh.gif" alt="Configuración-SSH-Paso-3">
-</p>
+![Configuración-SSH-Paso-3](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/ssh.gif)
 
 4. Cambiar la contraseña.
 - Ejecutar el comando: `sudo raspi-config`.
@@ -28,6 +26,9 @@ A continuación se describe de manera general el procedimiento a seguir para rea
 > Nota: El password de la Raspberry Pi de nuestro equipo es `lania2`.
 
 - `Ok` para confirmar.
+
+![Configuración-SSH-Paso-4](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/password.gif)
+
 5. Cambiar el nombre de host.
 - Seleccionar ahora la opción `2. Hostname`.
 - Seleccionar `Ok` y cuando lo solicite, introducir el nuevo hostname.
@@ -37,6 +38,11 @@ A continuación se describe de manera general el procedimiento a seguir para rea
 > El hostname de la Raspberry Pi de nuestro equipo es `rpi-lania2`.
 
 - `Ok` para confirmar.
-5. Finalizar configuración.
+
+![Configuración-SSH-Paso-5](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/hostname.gif)
+
+6. Finalizar configuración.
 - Seleccionar la opción `<Finish>`.
 - `Yes` para guardar cambios y reiniciar el dispositivo.
+
+![Configuración-SSH-Paso-6](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/finalizar.gif)

@@ -4,7 +4,8 @@ A continuación se describe de manera general el procedimiento a seguir para con
 2. Conectar un teclado USB a la Raspberry Pi.
 3. Conectar un mouse USB a la Raspberry Pi.
 4. Conectar la Raspberry Pi a un monitor con entrada HDMI.
-5. Conectar la Raspberry Pi a la corriente eléctrica, usando un cargador micro-USB.
+5. Conectar la Raspberry Pi a una red local, por medio de un cable Ethernet.
+6. Conectar la Raspberry Pi a la corriente eléctrica, usando un cargador micro-USB.
 > Nota: Se recomienda alimentar la Raspberry Pi con voltaje de 5V y corriente de 2A.
 
 <p align="center">
@@ -26,5 +27,11 @@ A continuación se describe de manera general el procedimiento a seguir para con
 <img src="https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/RPI_lania_2/interfaces.png" alt="Configuración-Paso-7">
 </p>
 
-9. Apagar el sistema.
+9. Obtener la dirección IP del dispositivo.
+- Abrir una `Terminal`.
+- Ejecutar el comando `ifconfig eth0`.
+- Ubicar la dirección IP del dispositivo.
+- Cerrar la terminal, ejecutando el comando `exit`.
+
+10. Apagar el sistema.
 - Seleccionar la opción `Shutdown...` del menú inicial.

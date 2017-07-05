@@ -1,0 +1,1 @@
+A continuación se describe de manera general el procedimiento a seguir para realizar la configuración adicional de la Raspberry Pi a través de SSH:

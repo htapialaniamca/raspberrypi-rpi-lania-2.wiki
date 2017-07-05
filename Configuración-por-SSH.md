@@ -35,3 +35,8 @@ A continuación se describe de manera general el procedimiento a seguir para rea
 
 - El hostname se utiliza para conectarse al dispositivo sin necesidad de la IP.
 > El hostname de la Raspberry Pi de nuestro equipo es `rpi-lania2`.
+
+- `Ok` para confirmar.
+5. Finalizar configuración.
+- Seleccionar la opción `<Finish>`.
+- `Yes` para guardar cambios y reiniciar el dispositivo.

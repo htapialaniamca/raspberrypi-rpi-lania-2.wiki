@@ -17,3 +17,4 @@ En el siguiente documento se detallan los pasos a seguir para la configuración 
 Pasos a seguir
 ---
 1. [Instalación del Sistema Operativo](/htapialaniamca/raspberrypi-rpi-lania-2/wiki/Instalación-del-Sistema-Operativo)
+2. [[Configuración inicial]]

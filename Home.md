@@ -18,3 +18,4 @@ Pasos a seguir
 ---
 1. [[Instalación del Sistema Operativo]]
 2. [[Configuración inicial]]
+3. [[Configuración por SSH]]

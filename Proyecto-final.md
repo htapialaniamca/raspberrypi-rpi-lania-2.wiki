@@ -40,11 +40,11 @@ Como ya se mencionó, el objetivo de este proyecto es establecer la comunicació
 - Para el caso de la Raspberry Pi 4, al no ser un sensor como tal, no tendría 1 subproceso que se encargue de estar monitoreando, pero sí tendría 1 subproceso encargado de esperar las peticiones de los demás.
 - Para el caso de las Raspberry Pi 2, 3 y 5, se van a ejecutar en paralelo los 2 subprocesos mencionados previamente.
 - Lo cual da un total de 8 subprocesos distribuidos de la siguiente forma:
-1. __Raspberry Pi 1 / Subproceso 1__. Sensor de movimiento : monitoreando sensor.
-2. __Raspberry Pi 2 / Subproceso 1__. Sensor de temperatura y humedad : monitoreando sensor.
-3. __Raspberry Pi 2 / Subproceso 2__. Sensor de temperatura y humedad : esperando peticiones.
-4. __Raspberry Pi 3 / Subproceso 1__. Sensor de distancia : monitoreando sensor.
-5. __Raspberry Pi 3 / Subproceso 2__. Sensor de distancia : esperando peticiones.
-6. __Raspberry Pi 4 / Subproceso 1__. Cámara : esperando peticiones.
-7. __Raspberry Pi 5 / Subproceso 1__. Sensor de intensidad luminosa : monitoreando sensor.
-8. __Raspberry Pi 5 / Subproceso 2__. Sensor de intensidad luminosa : esperando peticiones.
+    1. __Raspberry Pi 1 / Subproceso 1__. Sensor de movimiento : monitoreando sensor.
+    2. __Raspberry Pi 2 / Subproceso 1__. Sensor de temperatura y humedad : monitoreando sensor.
+    3. __Raspberry Pi 2 / Subproceso 2__. Sensor de temperatura y humedad : esperando peticiones.
+    4. __Raspberry Pi 3 / Subproceso 1__. Sensor de distancia : monitoreando sensor.
+    5. __Raspberry Pi 3 / Subproceso 2__. Sensor de distancia : esperando peticiones.
+    6. __Raspberry Pi 4 / Subproceso 1__. Cámara : esperando peticiones.
+    7. __Raspberry Pi 5 / Subproceso 1__. Sensor de intensidad luminosa : monitoreando sensor.
+    8. __Raspberry Pi 5 / Subproceso 2__. Sensor de intensidad luminosa : esperando peticiones.

@@ -2,15 +2,16 @@ Objetivo
 ---
 El proyecto final de la materia de Cómputo de Alto Desempeño consiste en crear un clúster usando 5 placas Raspberry Pi y establecer la comunicación en paralelo entre los dispositivos conectados. A continuación se describen los archivos y detalles necesarios para su implementación y ejecución.
 
-1. Requisitos
+Requisitos
+---
 - 5 placas Raspberry Pi funcionando correctamente y conectadas una red local.
 - 5 dispositivos (4 sensores y 1 cámara) conectados a su respectiva Raspberry Pi y funcionando correctamente.
 - Acceso a las Raspberry PI por SSH.
 - Comunicación en paralelo, haciendo uso de la librería MPI.
 - Un script para su ejecución.
 
-2. Sensores
-
+Sensores
+---
 Para este proyecto se usaron 4 sensores y una cámara para estimular la comunicación entre todos los procesos conectados al clúster de Raspberry Pi. La distribución de los dispositivos quedó de la siguiente forma:
 - __Raspberry Pi 1__. Hostname: `rpi-lania1`. Sensor de movimiento.
 - __Raspberry Pi 2__. Hostname: `rpi-lania2`. Sensor de temperatura y humedad.
@@ -18,8 +19,8 @@ Para este proyecto se usaron 4 sensores y una cámara para estimular la comunica
 - __Raspberry Pi 4__. Hostname: `rpi-lania4`. Cámara.
 - __Raspberry Pi 5__. Hostname: `rpi-lania5`. Sensor de intensidad luminosa.
 
-3. Implementación
-
+Implementación
+---
 Como ya se mencionó, el objetivo de este proyecto es establecer la comunicación en paralelo entre las 5 Raspberry Pi. Cada dispositivo tiene asociado un sensor (o la cámara en el caso de la Raspberry Pi 4). Lo que se determinó para este proyecto es lo siguiente:
 - Cada Raspberry Pi va a tener asociado 2 _slots_ (o subprocesos), a excepción de las Raspberry Pi 1 y 4. Cada subproceso va a realizar una tarea específica:
     * Monitorear (realizar lecturas) del sensor.
@@ -39,11 +40,11 @@ Como ya se mencionó, el objetivo de este proyecto es establecer la comunicació
 - Para el caso de la Raspberry Pi 4, al no ser un sensor como tal, no tendría 1 subproceso que se encargue de estar monitoreando, pero sí tendría 1 subproceso encargado de esperar las peticiones de los demás.
 - Para el caso de las Raspberry Pi 2, 3 y 5, se van a ejecutar en paralelo los 2 subprocesos mencionados previamente.
 - Lo cual da un total de 8 subprocesos distribuidos de la siguiente forma:
-    (1) __Raspberry Pi 1 / Subproceso 1__. Sensor de movimiento : monitoreando sensor.
-    (2) __Raspberry Pi 2 / Subproceso 1__. Sensor de temperatura y humedad : monitoreando sensor.
-    (3) __Raspberry Pi 2 / Subproceso 2__. Sensor de temperatura y humedad : esperando peticiones.
-    (4) __Raspberry Pi 3 / Subproceso 1__. Sensor de distancia : monitoreando sensor.
-    (5) __Raspberry Pi 3 / Subproceso 2__. Sensor de distancia : esperando peticiones.
-    (6) __Raspberry Pi 4 / Subproceso 1__. Cámara : esperando peticiones.
-    (7) __Raspberry Pi 5 / Subproceso 1__. Sensor de intensidad luminosa : monitoreando sensor.
-    (8) __Raspberry Pi 5 / Subproceso 2__. Sensor de intensidad luminosa : esperando peticiones.
+1. __Raspberry Pi 1 / Subproceso 1__. Sensor de movimiento : monitoreando sensor.
+2. __Raspberry Pi 2 / Subproceso 1__. Sensor de temperatura y humedad : monitoreando sensor.
+3. __Raspberry Pi 2 / Subproceso 2__. Sensor de temperatura y humedad : esperando peticiones.
+4. __Raspberry Pi 3 / Subproceso 1__. Sensor de distancia : monitoreando sensor.
+5. __Raspberry Pi 3 / Subproceso 2__. Sensor de distancia : esperando peticiones.
+6. __Raspberry Pi 4 / Subproceso 1__. Cámara : esperando peticiones.
+7. __Raspberry Pi 5 / Subproceso 1__. Sensor de intensidad luminosa : monitoreando sensor.
+8. __Raspberry Pi 5 / Subproceso 2__. Sensor de intensidad luminosa : esperando peticiones.

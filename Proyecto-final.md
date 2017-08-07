@@ -66,3 +66,13 @@ rank 5=rpi-lania4.local slot=0
 rank 6=rpi-lania5.local slot=0
 rank 7=rpi-lania5.local slot=1
 ```
+
+Como se puede apreciar, cada Raspberry Pi tiene asociada un `slot` y un `rank` en particular. Los slots definen el subproceso en cuestión. Para que sea posible hacer uso de slots para la ejecución del script en paralelo, es necesario definir en un archivo denominado `hostfile` la distribución de slots por cada host, de la siguiente manera:
+
+```
+rpi-lania1.local slots=1
+rpi-lania2.local slots=2
+rpi-lania3.local slots=2
+rpi-lania4.local slots=1
+rpi-lania5.local slots=2
+```

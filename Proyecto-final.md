@@ -66,6 +66,7 @@ rank 5=rpi-lania4.local slot=0
 rank 6=rpi-lania5.local slot=0
 rank 7=rpi-lania5.local slot=1
 ```
+[(Descargar archivo)](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/Proyecto/rankfileproyecto)
 
 Como se puede apreciar, cada Raspberry Pi tiene asociada un `slot` y un `rank` en particular. Por conveniencia, se determinó que la Raspberry Pi 1 servirá como el host `master`. Para que sea posible hacer uso de slots para la ejecución del script en paralelo, es necesario definir en un archivo denominado `hostfile`, la distribución de slots por cada host, de la siguiente manera:
 
@@ -76,6 +77,7 @@ rpi-lania3.local slots=2
 rpi-lania4.local slots=1
 rpi-lania5.local slots=2
 ```
+[(Descargar archivo)](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/Proyecto/hostfileproyecto)
 
 En el script que se mostrará a continuación, se identifica claramente la labor de cada subproceso, identificado por el `rank` asociado.
 
@@ -374,6 +376,7 @@ elif rank == 7:
 
 GPIO.cleanup()
 ```
+[(Descargar archivo)](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-2/master/Proyecto/comadesproyecto.py)
 
 Ejecución
 ---

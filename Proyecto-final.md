@@ -40,6 +40,7 @@ Como ya se mencionó, el objetivo de este proyecto es establecer la comunicació
 - Para el caso de la Raspberry Pi 4, al no ser un sensor como tal, no tendría 1 subproceso que se encargue de estar monitoreando, pero sí tendría 1 subproceso encargado de esperar las peticiones de los demás.
 - Para el caso de las Raspberry Pi 2, 3 y 5, se van a ejecutar en paralelo los 2 subprocesos mencionados previamente.
 - Lo cual da un total de 8 subprocesos distribuidos de la siguiente forma:
+
     * __(1) Raspberry Pi 1 / Subproceso 1__. Sensor de movimiento : monitoreando sensor.
     * __(2) Raspberry Pi 2 / Subproceso 1__. Sensor de temperatura y humedad : monitoreando sensor.
     * __(3) Raspberry Pi 2 / Subproceso 2__. Sensor de temperatura y humedad : esperando peticiones.
@@ -48,3 +49,20 @@ Como ya se mencionó, el objetivo de este proyecto es establecer la comunicació
     * __(6) Raspberry Pi 4 / Subproceso 1__. Cámara : esperando peticiones.
     * __(7) Raspberry Pi 5 / Subproceso 1__. Sensor de intensidad luminosa : monitoreando sensor.
     * __(8) Raspberry Pi 5 / Subproceso 2__. Sensor de intensidad luminosa : esperando peticiones.
+
+Comunicación en paralelo
+---
+Como ya se mencionó anteriormente, la comunicación en paralelo se hace mediante la librería MPI. Se requiere ejecutar un script desde un proceso definido como `master` que iniciará la comunicación hacia el resto de los procesos, denominados `slave`.
+Para lograr este propósito es necesario asociar a cada uno de los subprocesos definidos en la sección anterior con un `rank` en particular, es decir, definir un identificador para cada subproceso involucrado en la comunicación en paralelo.
+Esto se logra con un archivo denominado `rankfile` de la siguiente manera:
+
+```
+rank 0=rpi-lania1.local slot=0
+rank 1=rpi-lania2.local slot=0
+rank 2=rpi-lania2.local slot=1
+rank 3=rpi-lania3.local slot=0
+rank 4=rpi-lania3.local slot=1
+rank 5=rpi-lania4.local slot=0
+rank 6=rpi-lania5.local slot=0
+rank 7=rpi-lania5.local slot=1
+```

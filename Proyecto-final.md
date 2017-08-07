@@ -77,6 +77,8 @@ rpi-lania4.local slots=1
 rpi-lania5.local slots=2
 ```
 
+En el script que se mostrará a continuación, se identifica claramente la labor de cada subproceso, identificado por el `rank` asociado.
+
 Script
 ---
 El script que permite la comunicación en paralelo entre las 5 Raspberry Pi quedó implementado de la siguiente manera:

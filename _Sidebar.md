@@ -3,7 +3,8 @@
 [[Configuración inicial]]
 [[Configuración por SSH]]
 
-# Prácticas
+# Sensor
+[[Configuración de sensor]]
 
 # Proyecto
 [[Proyecto final]]

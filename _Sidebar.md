@@ -6,5 +6,4 @@
 # Prácticas
 
 # Proyecto
-[[Configuración de sensor de temperatura/humedad]]
 [[Proyecto final]]
